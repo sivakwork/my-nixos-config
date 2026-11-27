@@ -27,13 +27,9 @@
               size = "100%";
               content = {
                 type = "filesystem";
-                format = "xfs";
+                format = "zfs";
                 mountpoint = "/";
-                mountOptions = [
-                  "defaults"
-                  "noatime"
-                  "inode64"
-                ];
+                mountOptions = [];
               };
             };
           };
