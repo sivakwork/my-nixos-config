@@ -37,10 +37,6 @@ in
         allowedIPs = [ "${assigned_ips.node}/32" ];
       }
       {
-        publicKey = "jgofJfLgLGhA9MCUEPpb+OwsDznx3Y/m1WBhVSk8VVI="; # laptop
-        allowedIPs = [ "${assigned_ips.laptop}/32" ];
-      }
-      {
         publicKey = "1FsFAPMWF1UoaDAFLIvnkXU6vJtXpsJN1g48KH+SYz8="; # nixos
         allowedIPs = [ "${assigned_ips.nixos}/32" ];
       }

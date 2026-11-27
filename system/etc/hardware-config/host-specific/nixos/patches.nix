@@ -2,7 +2,6 @@
 
 {
   services.hardware.openrgb.enable = true;
-  systemd.services.fancontrol.enable = true;
   environment.systemPackages = with pkgs; [ 
     openrgb
     lm_sensors
@@ -15,11 +14,6 @@
   '';
   boot.initrd.compressorArgs = [ "-1" "-T0" ];
   boot.kernelParams = [
-    "mitigations=off"
-    "isolcpus=1-11"
-    "rcu_nocbs=1-11"
-    "nohz_full=1-11"
-    "initcall_blacklist=dw_i2c_init_driver"
   ];
   boot.kernel.sysctl = {
     "kernel.numa_balancing" = 1;
