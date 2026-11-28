@@ -18,7 +18,6 @@
         kdePackages.kio-fuse #to mount remote filesystems via FUSE
         kdePackages.kio-extras #extra protocols support (sftp, fish and more)
         kdePackages.dolphin
-        (pkgs.callPackage ../defs/armorpaint.nix {})
   ];
 
     services.flatpak.enable = true;

@@ -17,9 +17,6 @@
   ];
   boot.kernel.sysctl = {
     "kernel.numa_balancing" = 1;
-    "vm.swappiness" = 5;
-    "vm.dirty_ratio" = 10;
-    "vm.dirty_background_ratio" = 5;
   };
 
   boot.blacklistedKernelModules = [
