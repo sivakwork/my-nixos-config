@@ -21,6 +21,7 @@ rebuild-remote() {
         node)   ip=10.100.0.3 ;;
         nixos)  ip=10.100.0.4 ;;
         laptop) ip=10.100.0.5 ;;
+        edge)   ip=10.100.0.6 ;;
         *) echo "Unknown host: $1"; return 1 ;;
     esac
 

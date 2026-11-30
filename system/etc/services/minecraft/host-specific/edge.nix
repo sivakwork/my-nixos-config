@@ -1,4 +1,4 @@
-{
+if (true) then {} else {
   systemd.tmpfiles.rules = [
     "d /srv/deceased-craft 0750 1000 1000 -"
   ];
